@@ -1,5 +1,7 @@
 # VIC-20 assembly programs
 
+NOTE: I made this in 2022 by myself, no AI!
+
 The VIC-20 was my first computer when I was a child, and I regret not having been able to program complex things with it beyond BASIC. So some 30-40 years later, as a personal pleasure and a tribute to that little computer, I wrote these games in assembly, fully exploiting the limited, but quite complete, VIC's hardware. And indeed it can do amazing things when going low-level!
 
 See executable disk images in [Releases](https://github.com/malessandrini/vic20/releases/latest).
